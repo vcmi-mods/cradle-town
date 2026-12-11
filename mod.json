@@ -6,7 +6,7 @@
 	"version" : "1.0.1",
 	"modType" : "Town",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"chinese" : {
 		"name" : "摇篮",
