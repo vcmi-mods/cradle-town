@@ -3,7 +3,9 @@
 		"name" : "Cradle",
 		"alignment" : "good",
 		"boat" : "boatFortress",
-		"nativeTerrain" : ["nightStone"],
+		"nativeTerrain" : [
+			"nightStone"
+		],
 		"creatureBackground" : {
 			"120px" : "cradle/creaturebg120px",
 			"130px" : "cradle/creaturebg130px"
