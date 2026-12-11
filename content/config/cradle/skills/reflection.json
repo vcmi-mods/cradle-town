@@ -12,7 +12,7 @@
 			"effects" : {
 				"main" : {
 					"type" : "MAGIC_MIRROR",
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"duration" : "N_TURNS"
 				}
 			}
